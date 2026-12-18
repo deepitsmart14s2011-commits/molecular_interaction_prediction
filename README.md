@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🧬 Molecular Interaction Prediction Using Deep Learning
 
 ### Drug–Target Binding Affinity Prediction Using SMILES, Protein Sequences and a Two-Branch CNN
@@ -422,3 +423,7 @@ This project is distributed under the MIT License if an MIT license file is incl
 - PyTorch for Deep Learning tools.
 - Streamlit for the interactive application framework.
 - The open-source Python community.
+=======
+# molecular_interaction_prediction
+Deep Learning-based Drug–Target Binding Affinity Prediction using SMILES, Protein Sequences, PyTorch, CNN and the DAVIS Dataset.
+>>>>>>> 7119b5a98ef35db6c48e544b45422f5c003c2a76
