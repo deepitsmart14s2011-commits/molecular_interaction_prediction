@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # 🧬 Molecular Interaction Prediction Using Deep Learning
 
 ### Drug–Target Binding Affinity Prediction Using SMILES, Protein Sequences and a Two-Branch CNN
