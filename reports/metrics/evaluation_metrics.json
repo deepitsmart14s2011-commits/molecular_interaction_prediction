@@ -1,0 +1,9 @@
+{
+    "test_records": 4169,
+    "MAE": 0.536755019682264,
+    "MSE": 0.6818731501896241,
+    "RMSE": 0.8257561081757883,
+    "R2_Score": 0.03998528196307127,
+    "best_training_epoch": 2,
+    "evaluation_device": "cpu"
+}

@@ -1,0 +1,11 @@
+{
+    "total_interaction_records": 25772,
+    "unique_drugs": 68,
+    "unique_proteins": 379,
+    "average_binding_affinity": 5.407418806300983,
+    "median_binding_affinity": 4.999995657076895,
+    "minimum_binding_affinity": 4.999995657076895,
+    "maximum_binding_affinity": 9.935542010773082,
+    "average_drug_length": 54.1764705882353,
+    "average_protein_length": 744.8496042216359
+}

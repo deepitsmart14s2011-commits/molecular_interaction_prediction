@@ -1,0 +1,11 @@
+{
+    "best_epoch": 2,
+    "best_validation_mse": 0.44749959733566813,
+    "epochs_completed": 7,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "loss_function": "MSE",
+    "target_mean": 5.43416690826416,
+    "target_std": 0.8597846627235413
+}
